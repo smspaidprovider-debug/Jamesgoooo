@@ -1,0 +1,8 @@
+{
+  "name": "JEME FB Tool Bot & Control Center",
+  "description": "Telegram bot management, 24/7 uptime monitor, FB Checker, proxy rotation, and account creation engine for JEME.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "version": "1.1",
+  "savedAt": "2026-12-02T12:53:48.899Z",
+  "settings": {},
+  "globalProxies": [],
+  "usersMap": {
+    "7831629041": {
+      "id": "7831629041",
+      "username": "CODINGJAMES_X",
+      "firstName": "⟦𝗖𝗢𝗗𝗜𝗡𝗚_𝗝𝗔𝗠𝗘𝗦⟧",
+      "role": "admin",
+      "status": "approved",
+      "dailyLimit": 9999,
+      "usedToday": 18,
+      "lastResetDate": "2026-12-01",
+      "totalOk": 5,
+      "totalPending": 0,
+      "totalFail": 12,
+      "joinedAt": 1796119580471,
+      "lastActiveAt": 1796128199533
+    },
+    "8793560820": {
+      "id": "8793560820",
+      "username": "AYa4nMalik",
+      "firstName": "Ayaan",
+      "role": "user",
+      "status": "approved",
+      "dailyLimit": 25,
+      "usedToday": 3,
+      "lastResetDate": "2026-12-01",
+      "totalOk": 3,
+      "totalPending": 0,
+      "totalFail": 0,
+      "joinedAt": 1796128117200,
+      "lastActiveAt": 1796128189105
+    },
+    "5230035985": {
+      "id": "5230035985",
+      "username": "OWNER_RAKIB_9",
+      "firstName": "OWNER RAKIB",
+      "role": "user",
+      "status": "approved",
+      "dailyLimit": 25,
+      "usedToday": 5,
+      "lastResetDate": "2026-12-01",
+      "totalOk": 0,
+      "totalPending": 0,
+      "totalFail": 0,
+      "joinedAt": 1796129880762,
+      "lastActiveAt": 1796130086709
+    }
+  },
+  "usersData": {
+    "5230035985": {
+      "config": {
+        "password": "",
+        "cc": "880",
+        "proxy": "",
+        "delay": 1,
+        "retries": 4,
+        "timeout": 18,
+        "threads": 4,
+        "skip_probe": true,
+        "fresh_id": true,
+        "strict_proxy": true,
+        "precheck_gql": true,
+        "proxy_saver": true,
+        "gql_via_direct": true,
+        "checker_use_proxy": false,
+        "auto_proxy_refresh": true,
+        "auto_proxy_country": true,
+        "auto_otp_resend": 2,
+        "pc_otp_resends": 3,
+        "pc_recovery_urls": [
+          "https://www.facebook.com/login/identify/",
+          "https://m.facebook.com/login/",
+          "https://www.facebook.com/login/",
+          "https://www.facebook.com/hacked/"
+        ],
+        "engine_mode": "hybrid",
+        "proxy_mode": "rotate",
+        "fb_tools_password": "sohan@01",
+        "fb_tools_source": "2oo9",
+        "fb_tools_2oo9_range": "2359153XXX",
+        "fb_tools_2oo9_range_label": "🇹🇩 Chad (2359153XXX)",
+        "fb_tools_2oo9_sid": "Facebook",
+        "fb_tools_human_delay": true,
+        "batch": 0,
+        "resume_mode": true
+      },
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "5862830973": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "5912995318": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "6805800129": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "6991526772": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7083700733": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7197983903": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7202432072": {
+      "config": {
+        "password": "",
+        "cc": "880",
+        "proxy": "",
+        "delay": 1,
+        "retries": 4,
+        "timeout": 18,
+        "threads": 4,
+        "skip_probe": true,
+        "fresh_id": true,
+        "strict_proxy": true,
+        "precheck_gql": true,
+        "proxy_saver": true,
+        "gql_via_direct": true,
+        "checker_use_proxy": false,
+        "auto_proxy_refresh": true,
+        "auto_proxy_country": true,
+        "auto_otp_resend": 2,
+        "pc_otp_resends": 3,
+        "pc_recovery_urls": [
+          "https://www.facebook.com/login/identify/",
+          "https://m.facebook.com/login/",
+          "https://www.facebook.com/login/",
+          "https://www.facebook.com/hacked/"
+        ],
+        "engine_mode": "hybrid",
+        "proxy_mode": "rotate",
+        "fb_tools_password": "uss@02",
+        "fb_tools_source": "2oo9",
+        "fb_tools_2oo9_range": "2359150XXX",
+        "fb_tools_2oo9_range_label": "🇹🇩 Chad (2359150XXX)",
+        "fb_tools_2oo9_sid": "Facebook",
+        "fb_tools_human_delay": true,
+        "batch": 0,
+        "resume_mode": true
+      },
+      "proxies": [],
+      "pending": [],
+      "accounts": [
+        {
+          "ts": 1796215734,
+          "name": "Tuhin Mahmud",
+          "number": "23591507164",
+          "password": "uss@02",
+          "uid": "61596903641048",
+          "status": "OK",
+          "confirmed": true,
+          "printer": "77158bbba879338dc8eca6379d812bb3",
+          "engine": "kup-fbtools",
+          "cookies": {
+            "datr": "qBMQa5r_AEyLcYE1jJyyyKe1",
+            "sb": "thMQa2AB33C3KTw4VB5ZbtzJ",
+            "c_user": "61596903641048",
+            "fr": "053GW5yZIPO9BZHU8..BrEBOo..AAA.0.0.BrEBO2.AWdowsCeFW4DEjdSQIA_6LJsflk",
+            "xs": "34%3AN6cXVIMn2NIaqw%3A2%3A1796215732%3A-1%3A-1"
+          },
+          "err": ""
+        }
+      ]
+    },
+    "7318114944": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7405996224": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7491778880": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7578663781": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7602797026": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7706746956": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7816151250": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "7831629041": {
+      "config": {
+        "password": "",
+        "cc": "880",
+        "proxy": "",
+        "delay": 1,
+        "retries": 4,
+        "timeout": 18,
+        "threads": 4,
+        "skip_probe": true,
+        "fresh_id": true,
+        "strict_proxy": true,
+        "precheck_gql": true,
+        "proxy_saver": true,
+        "gql_via_direct": true,
+        "checker_use_proxy": false,
+        "auto_proxy_refresh": true,
+        "auto_proxy_country": true,
+        "auto_otp_resend": 2,
+        "pc_otp_resends": 3,
+        "pc_recovery_urls": [
+          "https://www.facebook.com/login/identify/",
+          "https://m.facebook.com/login/",
+          "https://www.facebook.com/login/",
+          "https://www.facebook.com/hacked/"
+        ],
+        "engine_mode": "hybrid",
+        "proxy_mode": "rotate",
+        "fb_tools_password": "Jobayer01619789895@@@$",
+        "fb_tools_source": "2oo9",
+        "fb_tools_2oo9_range": "235915XXX",
+        "fb_tools_2oo9_range_label": "🇹🇩 Chad (235915XXX)",
+        "fb_tools_2oo9_sid": "Facebook",
+        "fb_tools_human_delay": true,
+        "batch": 0,
+        "resume_mode": true
+      },
+      "proxies": [],
+      "pending": [],
+      "accounts": [
+        {
+          "ts": 1796198492,
+          "name": "Imran Khan",
+          "number": "23591548429",
+          "password": "Jobayer01619789895@@@$",
+          "uid": "61597140210521",
+          "status": "OK",
+          "confirmed": true,
+          "printer": "303f0a8e7926133efe36bf826345dd1c",
+          "engine": "kup-fbtools",
+          "cookies": {
+            "datr": "TtAPa00b3-lz0ERTyPhw1Q-Y",
+            "sb": "UdAPawGXvPThw1d_5lLFV29V",
+            "c_user": "61597140210521",
+            "fr": "0Rz7mNJlXv0VSAT5s.AWfbYW7GoitGe5Kq4Ni81r2TAAf9pekfDNVNOI5J0Yb2m1yPq6M.BrD9BR..AAA.0.0.BrD9BR.AWf_iQfrzS1t-6qs7vfSWnT6Tlw",
+            "xs": "15%3AwrCzkD3twqFb9Q%3A2%3A1796198489%3A-1%3A-1"
+          },
+          "err": ""
+        }
+      ]
+    },
+    "8126359842": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "8355265727": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "8488474364": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "8560129056": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    },
+    "8793560820": {
+      "config": null,
+      "proxies": [],
+      "pending": [],
+      "accounts": [
+        {
+          "ts": 1796128168,
+          "name": "Grace Hossain",
+          "number": "23591553662",
+          "password": "Rasel@@",
+          "uid": "61596844811894",
+          "status": "OK",
+          "confirmed": true,
+          "printer": "f7f020e37158ba20b1b2c434cfd903e1",
+          "engine": "kup-fbtools",
+          "cookies": {
+            "datr": "mr0Oa0rrYruRXfncfBnmiknr",
+            "sb": "mr0OaxvVbXVeYne7yDVN9W-N",
+            "c_user": "61596844811894",
+            "fr": "0wemGZwRflgHDMJ99.AWcI_p_u1Gbja0Ivf-bk5_Ea47sso8y2pCAnWZkYsY8O2MoZh_w.BrDr2a..AAA.0.0.BrDr2a.AWdNQCWqoktq1e6yy3pGk8YvNmY",
+            "xs": "17%3Au3EozQMuJdjKBA%3A2%3A1796128164%3A-1%3A-1"
+          },
+          "err": ""
+        },
+        {
+          "ts": 1796128188,
+          "name": "Rima Bakari",
+          "number": "23591546574",
+          "password": "Rasel@@",
+          "uid": "61596896889737",
+          "status": "OK",
+          "confirmed": true,
+          "printer": "afc074914599df25a621f1adcc6fa78a",
+          "engine": "kup-fbtools",
+          "cookies": {
+            "datr": "r70OaxLr-MiyM-d8giKPn9Jd",
+            "sb": "sL0Oa7e56o7GTB3NeelVa8er",
+            "c_user": "61596896889737",
+            "fr": "0CuNvBQ1FAB9OeAvn.AWf5JD21P-MRG_spi-L-JZOuU5IiSidOUts20GZEpL6WtqEyTk0.BrDr2v..AAA.0.0.BrDr2w.AWd1CjYPx0OZTzBtDaUCm0EPONs",
+            "xs": "46%3Awvh1CLBEeLNwMQ%3A2%3A1796128186%3A-1%3A-1"
+          },
+          "err": ""
+        },
+        {
+          "ts": 1796128224,
+          "name": "Nayeem Patel Dey",
+          "number": "23591599608",
+          "password": "Rasel@@",
+          "uid": "61596895569762",
+          "status": "OK",
+          "confirmed": true,
+          "printer": "7b08adcd9d31c6f93750af870d0634b6",
+          "engine": "kup-fbtools",
+          "cookies": {
+            "datr": "1b0Oa76j7A9IF53pKFMohimr",
+            "sb": "1b0OayJOPTalVqi5PpdatuB8",
+            "c_user": "61596895569762",
+            "fr": "00HE8JmlzOKTol7dP.AWffMsmf1Sp6NseUxjaMMi-hJXWI6j08L3hv8f2wj_L8k8TVybQ.BrDr3V..AAA.0.0.BrDr3V.AWeHhdSMVrCfl4wU3SZU_83G2hg",
+            "xs": "48%3AeacVekYIo9mOSg%3A2%3A1796128222%3A-1%3A-1",
+            "ps_l": "1",
+            "ps_n": "1"
+          },
+          "err": ""
+        }
+      ]
+    },
+    "8828333548": {
+      "config": {
+        "password": "",
+        "cc": "880",
+        "proxy": "",
+        "delay": 1,
+        "retries": 4,
+        "timeout": 18,
+        "threads": 4,
+        "skip_probe": true,
+        "fresh_id": true,
+        "strict_proxy": true,
+        "precheck_gql": true,
+        "proxy_saver": true,
+        "gql_via_direct": true,
+        "checker_use_proxy": false,
+        "auto_proxy_refresh": true,
+        "auto_proxy_country": true,
+        "auto_otp_resend": 2,
+        "pc_otp_resends": 3,
+        "pc_recovery_urls": [
+          "https://www.facebook.com/login/identify/",
+          "https://m.facebook.com/login/",
+          "https://www.facebook.com/login/",
+          "https://www.facebook.com/hacked/"
+        ],
+        "engine_mode": "hybrid",
+        "proxy_mode": "rotate",
+        "fb_tools_password": "",
+        "fb_tools_source": "2oo9",
+        "fb_tools_2oo9_range": "",
+        "fb_tools_2oo9_range_label": "",
+        "fb_tools_2oo9_sid": "",
+        "fb_tools_human_delay": true,
+        "batch": 0,
+        "resume_mode": true
+      },
+      "proxies": [],
+      "pending": [],
+      "accounts": []
+    }
+  }
+}
